@@ -1,0 +1,92 @@
+body {
+    background-color: #181924;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.top-banner {
+    width: 100%;
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    background-color: #2c2d3f;
+}
+
+.main-container {
+    max-width: 500px;
+    margin: -150px auto 0;
+    padding: 0 15px;
+}
+
+h1 {
+    color: white;
+    letter-spacing: 10px;
+    text-align: left;
+}
+
+.input-group {
+    background: #25273c;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    width: 90%;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    background: #25273c;
+    border-radius: 6px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #393a4b;
+    cursor: pointer;
+}
+
+
+.check-mark {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #484b6a;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.done .text-node {
+    text-decoration: line-through;
+    color: #777;
+}
+.done .check-mark {
+    background-color: #a259ff;
+}
+
+.text-node { flex-grow: 1; }
+
+.remove-item {
+    color: #494c6b;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+
+.edit-box {
+    background: #393a4b;
+    color: white;
+    border: none;
+    padding: 5px;
+    width: 100%;
+}
